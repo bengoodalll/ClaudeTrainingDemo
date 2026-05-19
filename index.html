@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Claude Practice Guide</title>
+  <link rel="stylesheet" href="style.css?v=20260519e" />
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <div class="bg" aria-hidden="true"></div>
+  <header class="site-header"></header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-inner hero-inner-stack">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span data-team-eyebrow>AI tutorial guide</span></p>
+          <h1>Bring<br /><span>Claude</span> <span data-team-headline>into everyday work.</span></h1>
+          <p class="hero-sub" data-team-sub>Set up the desktop app, connect the right tools, organize your work in Projects, and practice with workflows your team can actually use.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#team-picker">Start the tutorial</a>
+            <a class="btn btn-ghost" href="checklist.html">View setup checklist</a>
+            <a class="btn btn-link" href="test-documents.html">Download test documents</a>
+          </div>
+          <p class="small-note" data-team-note>Pick the team you're on below. The tutorial steps, prompt library, checklist, and downloadable test files all adapt to match your work.</p>
+        </div>
+
+        <div class="team-picker reveal" id="team-picker" aria-label="Choose your team">
+          <div class="team-picker-head">
+            <p class="section-kicker">Step 0 — Choose your team</p>
+            <h2>Which team are you on?</h2>
+            <p class="section-copy">Your selection saves to this browser so prompts, examples, and downloads stay tuned to your role.</p>
+          </div>
+          <div class="team-grid">
+            <button class="team-card" data-team="sales" type="button">
+              <span class="team-card-kicker">Account Executives</span>
+              <h3>Sales</h3>
+              <p>Prospecting, discovery, proposal response, renewals, and account planning across complex customers.</p>
+              <span class="team-card-action">Choose Sales</span>
+            </button>
+            <button class="team-card" data-team="psm" type="button">
+              <span class="team-card-kicker">Customer Success</span>
+              <h3>CS</h3>
+              <p>Customer check-ins, adoption narratives, follow-ups, risk briefs, and QBRs.</p>
+              <span class="team-card-action">Choose CS</span>
+            </button>
+            <button class="team-card" data-team="gr" type="button">
+              <span class="team-card-kicker">Policy &amp; Public Sector</span>
+              <h3>Policy</h3>
+              <p>Stakeholder one-pagers, hearing summaries, agency talking points, and weekly policy briefs.</p>
+              <span class="team-card-action">Choose Policy</span>
+            </button>
+            <button class="team-card" data-team="general" type="button">
+              <span class="team-card-kicker">All other teams</span>
+              <h3>General</h3>
+              <p>The broadly useful Claude workflows every employee can lean on &mdash; email, docs, meetings, and project work.</p>
+              <span class="team-card-action">Choose General</span>
+            </button>
+          </div>
+          <p class="team-picker-foot" id="team-picker-foot" hidden>
+            <span data-team-status></span>
+            <a class="btn btn-primary team-start-btn" href="step-1.html">Start Step 1</a>
+            <button class="text-link" type="button" id="team-clear">Change selection</button>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-head reveal">
+        <p class="section-kicker">Six focused lessons</p>
+        <h2>From first login to your first repeatable workflow.</h2>
+        <p class="section-copy" data-team-overview>Each step is short, practical, and connected to a specific setup outcome. Work straight through, then use the checklist before scheduling a 1-on-1.</p>
+      </div>
+
+      <div class="overview-grid">
+        <a class="overview-card" href="step-1.html">
+          <span class="overview-step-num">Step 01</span>
+          <h3>Download and Install</h3>
+          <p>Install Claude Desktop on Windows or macOS, sign in with company SSO, and confirm you are in the right account.</p>
+          <span class="overview-link">Begin</span>
+        </a>
+        <a class="overview-card" href="step-2.html">
+          <span class="overview-step-num">Step 02</span>
+          <h3>Configure Settings</h3>
+          <p>Turn on the settings that make Claude useful for work: memory, artifacts, tools, and account preferences.</p>
+          <span class="overview-link">Continue</span>
+        </a>
+        <a class="overview-card" href="step-3.html">
+          <span class="overview-step-num">Step 03</span>
+          <h3>Connect Your Tools</h3>
+          <p>Connect Microsoft 365, Slack if needed, PDF support, PowerPoint, and your work tools.</p>
+          <span class="overview-link">Connect</span>
+        </a>
+        <a class="overview-card" href="step-4.html">
+          <span class="overview-step-num">Step 04</span>
+          <h3>Projects</h3>
+          <p data-team-step4>Create persistent workspaces for territories, accounts, renewals, pilots, and recurring work motions.</p>
+          <span class="overview-link">Organize</span>
+        </a>
+        <a class="overview-card" href="step-5.html">
+          <span class="overview-step-num">Step 05</span>
+          <h3>Cowork</h3>
+          <p>Use Claude's agent mode for file-building, folder-based work, scheduled briefings, and multi-step tasks.</p>
+          <span class="overview-link">Automate</span>
+        </a>
+        <a class="overview-card" href="step-6.html">
+          <span class="overview-step-num">Step 06</span>
+          <h3>Skill Challenges</h3>
+          <p data-team-step6>Practice with starter, intermediate, and advanced prompts shaped around sales workflows.</p>
+          <span class="overview-link">Practice</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="section">
+        <div class="section-head reveal">
+          <p class="section-kicker">Helpful setup links</p>
+          <h2>Keep these close while you set up.</h2>
+        </div>
+        <div class="quick-links">
+          <a class="quick-link" href="tips.html">
+            <strong>Field notes</strong>
+            <span>Two-week test, local folders, and the Windows Cowork VM.</span>
+          </a>
+          <a class="quick-link" href="test-documents.html">
+            <strong>Test documents</strong>
+            <span>Download the practice files for your team.</span>
+          </a>
+          <a class="quick-link" href="checklist.html">
+            <strong>Setup checklist</strong>
+            <span>Confirm the essentials before a 1-on-1.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="script.js?v=20260519e"></script>
+</body>
+</html>

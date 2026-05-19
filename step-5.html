@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 5 | Claude Cowork</title>
+  <link rel="stylesheet" href="style.css?v=20260519e" />
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <div class="bg" aria-hidden="true"></div>
+  <header class="site-header"></header>
+  <div id="stepper-slot"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div>
+          <p class="eyebrow">Step 5 of 6</p>
+          <h1 class="page-title">Use Cowork when Claude needs to <span>do the work</span>.</h1>
+          <p class="page-intro">Cowork is Claude's desktop agent mode. Use it for multi-step work such as reading a folder, creating files, editing assets, or running a scheduled briefing.</p>
+        </div>
+        <aside class="page-summary">
+          <strong>Outcome</strong>
+          <p>You know when Cowork is worth using, how to connect a folder, and how to keep it safe.</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="page">
+      <section class="lesson-section">
+        <h2 class="lesson-title">Regular chat or Cowork?</h2>
+        <div class="compare-table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Use regular chat for</th>
+                <th>Use Cowork for</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Questions, quick summaries, and idea generation.</td>
+                <td>Building actual files in a connected folder.</td>
+              </tr>
+              <tr>
+                <td>Drafting email, talking points, or slide copy you will paste elsewhere.</td>
+                <td>Reading several files and producing a structured deliverable.</td>
+              </tr>
+              <tr>
+                <td>Fast back-and-forth decisions.</td>
+                <td>Multi-step work that can run with checkpoints.</td>
+              </tr>
+              <tr>
+                <td>Lower-cost exploratory work.</td>
+                <td>Higher-token tasks where autonomy saves meaningful time.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3>Open Cowork from Desktop</h3>
+              <p>Cowork runs in the Claude desktop app. Anthropic's download page notes that Cowork runs on Desktop and needs the desktop app running for tasks to complete.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3>Connect a narrow, <em>local</em> folder</h3>
+              <p>Create a focused folder <strong>locally on your computer</strong>, not in OneDrive. Examples: <code>~/Claude/Northstar Systems Renewal</code> on macOS, <code>C:\Users\&lt;you&gt;\Claude\Northstar Systems Renewal</code> on Windows. Give Cowork access to just that folder.</p>
+              <div class="warn-box" style="margin-top: 12px;">
+                <strong>Don't connect a OneDrive-synced folder.</strong> "Files on demand" placeholders break Cowork &mdash; Claude can read what's on disk, not the cloud reference. Keep working files local; sync the finished output afterward if you need to share. <a class="inline-link" href="tips.html">Why this matters</a>.
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3>Add source files first</h3>
+              <p>Put the relevant account list, template, transcript, notes, or PDF files in the connected folder before you start. Cowork performs better with a clear workspace.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h3>Give a task brief, not a vague command</h3>
+              <p>Include the goal, source files, format, audience, constraints, and review criteria. Ask for a short plan before file edits when the task is complex.</p>
+              <div class="prompt-block">
+                <div class="prompt-label">Cowork starter prompt</div>
+                <p class="prompt-text">Using the account list, meeting notes, and company PowerPoint template in this local folder, create a 10-slide account overview presentation for Northstar Systems. Include an executive summary, account context, product fit, renewal risks, recommended next steps, and a final slide with follow-up owners. Save the deck in this folder and list assumptions.</p>
+                <button class="copy-btn" type="button">Copy</button>
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">5</div>
+            <div class="step-content">
+              <h3>Review every output</h3>
+              <p>Open the generated files, check facts against source materials, and revise before sending. For decks, verify brand, layout, source data, and audience fit.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">6</div>
+            <div class="step-content">
+              <h3>Use scheduled tasks selectively</h3>
+              <p>A scheduled Monday briefing is a good first task. Keep it concise and work-focused so it does not burn unnecessary usage.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <h2 class="lesson-title">Monday briefing prompt</h2>
+        <div class="prompt-block">
+          <div class="prompt-label">Paste into Cowork scheduled tasks</div>
+          <p class="prompt-text">Every Monday at 7:30am: Using Microsoft 365 access, check my calendar for the upcoming week and list meetings with times and agenda details. Review unread Outlook emails from the previous Friday through this morning. Flag the top 3 urgent items. List open follow-ups that are overdue or due this week. Format everything as a clean 2-minute briefing with sections for calendar, urgent email, and follow-ups.</p>
+          <button class="copy-btn" type="button">Copy</button>
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <h2 class="lesson-title">What Cowork can and cannot do</h2>
+        <div class="capability-grid">
+          <div class="cap-item"><strong>Can:</strong> Read and write files in a folder you approve.</div>
+          <div class="cap-item"><strong>Can:</strong> Create drafts, decks, spreadsheets, documents, and checklists for review.</div>
+          <div class="cap-item"><strong>Can:</strong> Use connected work context when tools are enabled and the source material fits the task.</div>
+          <div class="cap-item"><strong>Can:</strong> Run recurring briefings when Desktop is available.</div>
+          <div class="cap-item cannot"><strong>Cannot:</strong> Replace your review of confidential, regulated, or customer-facing work.</div>
+          <div class="cap-item cannot"><strong>Cannot:</strong> Host a live website by itself. Use your team's normal publishing or hosting tool.</div>
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <h2 class="lesson-title">Windows users: enable the Cowork VM</h2>
+        <p class="lesson-copy">Cowork on macOS is currently ahead of the Windows version on a few capabilities &mdash; some skill plugins (PDF viewer, Excel skill running locally), some file-system operations, and a handful of mode commands depend on a Unix-like sandbox. The cleanest path on a managed Windows laptop is to run Cowork inside the Anthropic-provided VM.</p>
+
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3>Confirm hardware virtualization is on</h3>
+              <p><strong>Task Manager &rarr; Performance &rarr; CPU &rarr; Virtualization: Enabled</strong>. If it's disabled, ask your IT admin for help rather than touching BIOS.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3>Turn on the right Windows features</h3>
+              <p>"Turn Windows features on or off" &rarr; enable <strong>Virtual Machine Platform</strong> and <strong>Windows Subsystem for Linux</strong>. Reboot when prompted.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3>Open Cowork mode in Claude Desktop</h3>
+              <p>The first time you open Cowork mode on Windows, Claude offers to download the Cowork VM image. Accept and let it finish &mdash; one-time download, lives in your local AppData.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h3>Connect a local folder to the VM</h3>
+              <p>Pick the same kind of local folder from step 2 above. The VM mounts it read/write so Claude can create and edit real files.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">5</div>
+            <div class="step-content">
+              <h3>Smoke test</h3>
+              <p>Ask Claude: <em>"Create a one-paragraph test note named test.docx in this folder and tell me the path you saved it to."</em> If the file appears on disk, you're done.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="tip-box">
+          <strong>If the VM won't start:</strong> usually another hypervisor (Hyper-V, VirtualBox, an older Docker Desktop) is holding the virtualization layer. Reboot once, then email <a class="inline-link" href="mailto:goodallben4@gmail.com">goodallben4@gmail.com</a> with what you see.
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <div class="warn-box">
+          <strong>Cowork safety:</strong> Be selective about folder access. Stop the task if Claude tries to work outside the folder or behaves in a way that does not match your instructions. Anthropic also publishes <a class="inline-link" href="https://support.claude.com/en/articles/13364135-using-cowork-safely" target="_blank" rel="noopener">Cowork safety guidance</a>.
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <nav class="page-nav" aria-label="Page navigation">
+    <a class="btn btn-ghost" href="step-4.html">Projects</a>
+    <a class="btn btn-primary" href="step-6.html">Skill challenges</a>
+  </nav>
+
+  <footer class="site-footer"></footer>
+  <script src="script.js?v=20260519e"></script>
+</body>
+</html>

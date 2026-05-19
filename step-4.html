@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 4 | Claude Projects</title>
+  <link rel="stylesheet" href="style.css?v=20260519e" />
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <div class="bg" aria-hidden="true"></div>
+  <header class="site-header"></header>
+  <div id="stepper-slot"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div>
+          <p class="eyebrow">Step 4 of 6</p>
+          <h1 class="page-title">Make Projects your <span>working memory</span>.</h1>
+          <p class="page-intro">A Project is a persistent Claude workspace for a territory, account, initiative, or recurring task. Use it when Claude needs durable context across multiple conversations.</p>
+        </div>
+        <aside class="page-summary">
+          <strong>Outcome</strong>
+          <p>You have one clean Project with instructions, source files, and a first useful question.</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="page">
+      <section class="lesson-section">
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3>Create a focused Project</h3>
+              <p>Open Projects from the Claude sidebar and create a new Project. Name it for the work, not the tool. Example for your team: <strong data-team-project-example>Georgia Southeast Territory Q2</strong>.</p>
+              <p>Claude's official project guidance is here: <a class="inline-link" href="https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects" target="_blank" rel="noopener">create and manage projects</a>.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3>Add Project Instructions</h3>
+              <p>Use 2 to 4 sentences that define the role, audience, territory, and output style. Good instructions keep Claude from re-learning the same context every time.</p>
+              <div class="prompt-block">
+                <div class="prompt-label">Example instruction (tuned to your team)</div>
+                <p class="prompt-text" data-team-project-instruction>You are helping a sales rep manage the Northstar Systems pursuit. Focus on workflow transformation conversations with executive stakeholders. Be concise, sales-focused, and clear about assumptions. When creating account materials, format them so they can move into email, Word, Excel, or PowerPoint.</p>
+                <button class="copy-btn" type="button">Copy</button>
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3>Upload only useful reference files</h3>
+              <p>Start with current, high-signal files that match the Project. A bloated Project creates noise and makes answers less precise.</p>
+              <ul>
+                <li>Territory overview or account list.</li>
+                <li>Relevant product one-pagers or pitch decks.</li>
+                <li>Customer meeting notes and renewal details.</li>
+                <li>Pipeline data, action plans, or next-step trackers.</li>
+              </ul>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h3>Mirror the Project folder on your computer</h3>
+              <p>Create a matching folder <strong>locally on your computer</strong> &mdash; not in OneDrive. Put the source files there first, then upload or connect them. This gives you a clean handoff path if you later use Cowork.</p>
+              <div class="tip-box">
+                <strong>Why not OneDrive?</strong> OneDrive's "files on demand" sync sometimes hands Cowork a placeholder instead of the real file, and Claude can't read what isn't actually on disk. Keep working files local; sync only the finished output if you need to share it. <a class="inline-link" href="tips.html">More on this in field notes</a>.
+              </div>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">5</div>
+            <div class="step-content">
+              <h3>Start with a question that tests the context</h3>
+              <p>Ask something specific: "Based on the account list and notes, which customers have renewals in the next 90 days, and what should I do first?"</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">6</div>
+            <div class="step-content">
+              <h3>Keep Projects tidy</h3>
+              <p>Archive stale chats, replace outdated files, and update instructions when your territory or task changes. Projects work best when they stay current.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <h2 class="lesson-title">What belongs in a Project?</h2>
+        <div class="accordion">
+          <div class="accordion-item open">
+            <button class="accordion-header" type="button" aria-expanded="true">
+              Territory or account work
+              <span class="accordion-chevron">v</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                Use a Project for a territory, renewal, customer, pilot, or partner conversation where the same context will matter across more than one chat.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header" type="button" aria-expanded="false">
+              Reusable writing standards
+              <span class="accordion-chevron">v</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                Add examples of the tone, format, and level of detail you want. This is better than explaining the same writing preference in every prompt.
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-header" type="button" aria-expanded="false">
+              ChatGPT context transfers
+              <span class="accordion-chevron">v</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-content">
+                Do not try to import old chat history. Ask the old tool to make a brief handoff document, then upload that summary and the actual source files into Claude.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <div class="enterprise-box">
+          <strong>Enterprise note:</strong> If the company enables organization-level knowledge features such as Ask Your Org or shared Projects, treat those as team workspaces. Personal Projects are still best for your individual territory, prep, and drafts.
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <nav class="page-nav" aria-label="Page navigation">
+    <a class="btn btn-ghost" href="step-3.html">Connect tools</a>
+    <a class="btn btn-primary" href="step-5.html">Use Cowork</a>
+  </nav>
+
+  <footer class="site-footer"></footer>
+  <script src="script.js?v=20260519e"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 1 | Download and Install Claude</title>
+  <link rel="stylesheet" href="style.css?v=20260519e" />
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <div class="bg" aria-hidden="true"></div>
+  <header class="site-header"></header>
+  <div id="stepper-slot"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div>
+          <p class="eyebrow">Step 1 of 6</p>
+          <h1 class="page-title">Download and <span>install</span>.</h1>
+          <p class="page-intro">Start with the desktop app. It gives you access to the strongest workflow features, including local desktop extensions, quick entry, synced conversations, and Cowork.</p>
+        </div>
+        <aside class="page-summary">
+          <strong>Outcome</strong>
+          <p>Claude Desktop is installed, launched, and signed in with your company account.</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="page">
+      <section class="lesson-section">
+        <div class="tab-switcher" role="tablist" aria-label="Choose operating system">
+          <button class="tab-btn" data-tab-target="windows" type="button" role="tab">Windows</button>
+          <button class="tab-btn" data-tab-target="macos" type="button" role="tab">macOS</button>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="windows">
+          <div class="steps">
+            <article class="step-card">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <h3>Download the Windows installer</h3>
+                <p>Go to <a class="inline-link" href="https://claude.com/download" target="_blank" rel="noopener">claude.com/download</a> and choose the Windows download. Most managed devices should use the standard Windows installer, not the arm64 version.</p>
+                <p>If the download is blocked, try a different browser first. If it still fails, contact the training lead or IT before using a non-official download source.</p>
+              </div>
+            </article>
+            <article class="step-card">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <h3>Run the installer</h3>
+                <p>Open the <code>.exe</code> file and follow the prompts. When installation finishes, Claude should launch automatically.</p>
+              </div>
+            </article>
+            <article class="step-card">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <h3>Sign in with your work account</h3>
+                <p>Choose the SSO option when prompted. Use your work email address and complete the SSO flow.</p>
+                <p>If you see an access error, close Claude, reopen it, and try again. A short SSO sync delay can look like an account problem.</p>
+              </div>
+            </article>
+            <article class="step-card">
+              <div class="step-number">4</div>
+              <div class="step-content">
+                <h3>Confirm the account</h3>
+                <p>Click your profile area and confirm you see your work email. If you see a personal account, sign out and sign back in through SSO.</p>
+              </div>
+            </article>
+          </div>
+          <div class="warn-box">
+            <strong>Windows note:</strong> Some managed Windows environments block new installers. Use the official Claude download page and ask for help if your device blocks the file.
+          </div>
+        </div>
+
+        <div class="tab-panel" data-tab-panel="macos">
+          <div class="steps">
+            <article class="step-card">
+              <div class="step-number">1</div>
+              <div class="step-content">
+                <h3>Download the macOS app</h3>
+                <p>Go to <a class="inline-link" href="https://claude.com/download" target="_blank" rel="noopener">claude.com/download</a> and choose Download for macOS.</p>
+              </div>
+            </article>
+            <article class="step-card">
+              <div class="step-number">2</div>
+              <div class="step-content">
+                <h3>Install Claude</h3>
+                <ul>
+                  <li>Open the downloaded <code>.dmg</code> file.</li>
+                  <li>Drag Claude into Applications.</li>
+                  <li>Eject the disk image when installation is complete.</li>
+                </ul>
+              </div>
+            </article>
+            <article class="step-card">
+              <div class="step-number">3</div>
+              <div class="step-content">
+                <h3>Launch from Applications</h3>
+                <p>Open Claude from Applications or Spotlight. If macOS asks for approval, use System Settings, Privacy and Security, then Open Anyway.</p>
+              </div>
+            </article>
+            <article class="step-card">
+              <div class="step-number">4</div>
+              <div class="step-content">
+                <h3>Sign in through SSO</h3>
+                <p>Use your work email and the SSO option. Confirm the profile area shows your company account before moving on.</p>
+              </div>
+            </article>
+            <article class="step-card">
+              <div class="step-number">5</div>
+              <div class="step-content">
+                <h3>Keep it easy to reach</h3>
+                <p>Right-click the Dock icon, choose Options, then Keep in Dock. Claude is most useful when it becomes part of your normal work surface.</p>
+              </div>
+            </article>
+          </div>
+          <div class="tip-box">
+            <strong>macOS note:</strong> New Claude desktop features often appear on Mac first. If a Windows teammate cannot see the same option yet, it may simply be a rollout difference.
+          </div>
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <h2 class="lesson-title">Do these before leaving Step 1</h2>
+        <div class="info-box">
+          <strong>Install from the official source.</strong> Claude's official download page also includes mobile apps, Chrome, PowerPoint, Excel, Word, and Slack surfaces. Start with Desktop first, then add the extras only after your company sign-in works.
+        </div>
+        <div class="callout">
+          <strong>Optional but useful:</strong> Install the mobile app after Desktop is working. Anthropic says conversations, projects, memory, and preferences sync when you are signed in, but Cowork itself runs on Desktop.
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <nav class="page-nav" aria-label="Page navigation">
+    <a class="btn btn-ghost" href="index.html">Overview</a>
+    <a class="btn btn-primary" href="step-2.html">Configure settings</a>
+  </nav>
+
+  <footer class="site-footer"></footer>
+  <script src="script.js?v=20260519e"></script>
+</body>
+</html>

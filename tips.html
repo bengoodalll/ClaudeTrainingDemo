@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Field Notes | Claude Practice Guide</title>
+  <link rel="stylesheet" href="style.css?v=20260519e" />
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <div class="bg" aria-hidden="true"></div>
+  <header class="site-header"></header>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div>
+          <p class="eyebrow">Field notes from the people running this</p>
+          <h1 class="page-title">Field <span>notes</span>.</h1>
+          <p class="page-intro">Practical lessons from rolling Claude out across teams. Read these once before you spend a week getting frustrated by something the training can already prevent.</p>
+        </div>
+        <aside class="page-summary">
+          <strong>Take what's useful</strong>
+          <p>None of this is policy. It's just what's worked for the people who've stuck with Claude past the first two weeks.</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="page">
+
+      <section class="lesson-section">
+        <p class="section-kicker">Tip 01</p>
+        <h2 class="lesson-title">Run a two-week first-time-user test on yourself.</h2>
+        <p class="lesson-copy">For the first two weeks, try to do every piece of your work with Claude in the loop &mdash; even the things you're sure aren't going to work. The point isn't to ship faster. The point is to map the boundary: what Claude clearly automates, what it sort of helps with, and what it just isn't useful for. You can't decide your real workflow without that map.</p>
+
+        <div class="info-box">
+          <strong>How I'd run it:</strong>
+          <ul class="step-content" style="margin-top: 8px;">
+            <li>Pick one Monday and commit to two weeks ending on a Friday.</li>
+            <li>Every time you start a task &mdash; emails, notes, prep, drafting, slides, briefs &mdash; ask Claude first. Even if it feels silly. Even if you're sure it'll be worse than just doing it yourself.</li>
+            <li>Keep a running notes doc with three buckets: <strong>automate</strong>, <strong>assist</strong>, and <strong>don't bother</strong>. One sentence per task, plus the prompt you used.</li>
+            <li>End of week one, look at the notes. The pattern usually shows up around day 4 or 5.</li>
+            <li>End of week two, you have an honest, personalized inventory. That's what you bring to the 1-on-1.</li>
+          </ul>
+        </div>
+
+        <div class="callout">
+          <strong>What surprised me:</strong> the things I assumed Claude couldn't do (writing my territory plan, drafting an RFP section) turned out to be the strongest fits. The things I assumed it could do (multi-tab spreadsheet pivots, live data tracking) turned out to need different tools. You don't know which is which without trying.
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <p class="section-kicker">Tip 02</p>
+        <h2 class="lesson-title">Create folders <em>locally first</em>. Then point your Project at them. Don't sync to OneDrive.</h2>
+        <p class="lesson-copy">This is the single most common Cowork issue I help people debug. The shape of the problem: you create a folder in OneDrive, sync it to your computer, point Cowork at it, and then half the files are placeholders that look like real files but don't actually exist on disk yet. Claude can't read what isn't downloaded, so half your context disappears silently and you don't know why the output is bad.</p>
+
+        <div class="warn-box">
+          <strong>Don't do:</strong> create the folder in OneDrive &rarr; sync to local &rarr; connect Cowork. The "files on demand" sync model breaks Claude's file access, and you'll waste hours wondering why the prompts work for some files and not others.
+        </div>
+
+        <div class="info-box">
+          <strong>Do this instead:</strong>
+          <ul class="step-content" style="margin-top: 8px;">
+            <li>Create the folder <strong>locally</strong>: <code>~/Claude</code> on macOS or <code>C:\Users\&lt;you&gt;\Claude</code> on Windows. One folder per Project &mdash; <code>~/Claude/Northstar Systems</code>, <code>~/Claude/Policy Weekly Briefs</code>.</li>
+            <li>Drop the source files there. Open one to confirm it's actually on disk, not a OneDrive placeholder with a cloud icon.</li>
+            <li>Open Cowork, choose <strong>Select folder</strong>, and pick that local folder.</li>
+            <li>If you need to share the output with a colleague, copy or upload <em>just the finished file</em> to OneDrive or SharePoint after Claude has finished writing it. Keep working files local.</li>
+          </ul>
+        </div>
+
+        <div class="tip-box">
+          <strong>Why this matters with Projects too:</strong> if you upload a file to a Project from a OneDrive placeholder, Claude reads what was on disk at upload time. If the OneDrive sync hasn't downloaded the real content yet, you'll upload an empty placeholder. Same fix &mdash; download the file fully before uploading.
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <p class="section-kicker">Tip 03</p>
+        <h2 class="lesson-title">Cowork on Windows is missing some features. Use the VM.</h2>
+        <p class="lesson-copy">Cowork is the agent mode that lets Claude run multi-step tasks across files and folders. The macOS version is currently ahead of the Windows version on a few capabilities, so if you're on a managed Windows laptop, the cleanest setup right now is to run Cowork inside the Anthropic-provided VM rather than fighting the Windows desktop client directly.</p>
+
+        <div class="capability-grid">
+          <div class="cap-item">
+            <strong>Available on both Windows and macOS:</strong> Projects, file uploads, connectors (Microsoft 365, Slack, etc.), web search, artifacts, memory, scheduled tasks once a folder is connected.
+          </div>
+          <div class="cap-item cannot">
+            <strong>Limited or unavailable on Windows native Cowork right now:</strong> some skill plugins (PDF viewer, Excel skill running locally), some file-system operations, and a handful of cowork mode commands that depend on a Unix-like sandbox.
+          </div>
+        </div>
+
+        <h3 class="lesson-title" style="margin-top: 24px;">Enabling the Cowork VM on a Windows laptop</h3>
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3>Confirm hardware virtualization is enabled</h3>
+              <p>Open <strong>Task Manager &rarr; Performance &rarr; CPU</strong> and check that <strong>Virtualization: Enabled</strong> is shown. If it's disabled, ask your IT admin for help rather than touching BIOS yourself.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3>Turn on Windows features</h3>
+              <p>Run <strong>Windows Features</strong> (Start menu &rarr; "Turn Windows features on or off") and enable both <strong>Virtual Machine Platform</strong> and <strong>Windows Subsystem for Linux</strong>. Reboot when prompted.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3>Open Claude Desktop, then Cowork mode</h3>
+              <p>In Claude Desktop, switch to Cowork mode. The first time you do this on Windows, Claude will offer to download the Cowork VM image. Accept it and let it finish &mdash; it's a one-time download and the VM lives in your local AppData.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h3>Connect a local folder</h3>
+              <p>Pick a folder you created locally per Tip 02. The VM will mount it read/write so Claude can actually create and edit files in there.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">5</div>
+            <div class="step-content">
+              <h3>Test with one prompt</h3>
+              <p>Run a prompt that creates a file: <em>"Create a one-paragraph test note in this folder named test.docx and tell me the path you saved it to."</em> If the file shows up on disk, the VM is working.</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="tip-box">
+          <strong>If the VM won't start:</strong> the most common cause is that another hypervisor (Hyper-V, VirtualBox, an older Docker Desktop) is already holding the virtualization layer. Reboot once, and if it still fails, email <a class="inline-link" href="mailto:goodallben4@gmail.com">goodallben4@gmail.com</a> with what you see.
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <p class="section-kicker">Tip 04</p>
+        <h2 class="lesson-title">A "good prompt" beats a "clever prompt" every time.</h2>
+        <p class="lesson-copy">The model is fine. Most of the difference between a good output and a useless one is the prompt. Specificity beats cleverness.</p>
+        <ul class="step-content">
+          <li><strong>Audience:</strong> tell Claude who's reading the output. "For an executive sponsor" gets a different result than "for an operations lead."</li>
+          <li><strong>Format:</strong> ask for the exact shape. "One-page agenda," "two-paragraph data narrative," "five-slide outline." Claude will match what you describe.</li>
+          <li><strong>Constraint:</strong> set a word limit. "Under 200 words" forces the model to make choices instead of padding.</li>
+          <li><strong>Voice:</strong> name a tone. "Trusted partner" lands very different from "consultative AE" or "policy analyst."</li>
+          <li><strong>Iterate:</strong> rewrite one section, don't restart the whole thing. "Rewrite paragraph two in a more neutral register" is faster than re-running the prompt.</li>
+        </ul>
+      </section>
+
+      <section class="lesson-section">
+        <p class="section-kicker">Tip 05</p>
+        <h2 class="lesson-title">If it's going outside the company, a human edits it.</h2>
+        <p class="lesson-copy">Anything going to customers, partners, or the public should be edited by a human before it ships. In practice that means: read the whole output, fact-check claims, and rewrite at least one paragraph in your own voice. The output will be better, and it will sound like the person sending it.</p>
+      </section>
+
+      <section class="lesson-section">
+        <div class="schedule-card">
+          <h2>Have a tip you'd add?</h2>
+          <p>This page grows with every team that goes through training. Email me what's worked for you and I'll add it.</p>
+          <div class="action-row">
+            <a class="btn btn-primary" href="mailto:goodallben4@gmail.com?subject=Claude%20tip%20to%20add">Email goodallben4@gmail.com</a>
+            <a class="btn btn-ghost" href="checklist.html">Back to checklist</a>
+          </div>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"></footer>
+  <script src="script.js?v=20260519e"></script>
+</body>
+</html>

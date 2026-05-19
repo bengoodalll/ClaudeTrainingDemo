@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Step 3 | Connect Claude to Work Tools</title>
+  <link rel="stylesheet" href="style.css?v=20260519e" />
+</head>
+<body>
+  <div id="scroll-progress"></div>
+  <div class="bg" aria-hidden="true"></div>
+  <header class="site-header"></header>
+  <div id="stepper-slot"></div>
+
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner">
+        <div>
+          <p class="eyebrow">Step 3 of 6</p>
+          <h1 class="page-title">Connect Claude to your <span>work context</span>.</h1>
+          <p class="page-intro">Connectors are the difference between a generic chat and a useful work assistant. They let Claude search or act through tools you have authorized and only within permissions you already have.</p>
+        </div>
+        <aside class="page-summary">
+          <strong>Outcome</strong>
+          <p>Microsoft 365, file, PDF, PowerPoint, and team communication context are ready to test.</p>
+        </aside>
+      </div>
+    </section>
+
+    <div class="page">
+      <section class="lesson-section">
+        <div class="steps">
+          <article class="step-card">
+            <div class="step-number">1</div>
+            <div class="step-content">
+              <h3>Open Connectors</h3>
+              <p>Go to Settings, then Connectors or Integrations. If you do not see a connector you expect, it may need to be enabled by an owner or admin first.</p>
+              <p>Official connector guidance is available at <a class="inline-link" href="https://claude.com/docs/connectors/overview" target="_blank" rel="noopener">Claude connectors overview</a>.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">2</div>
+            <div class="step-content">
+              <h3>Connect Microsoft 365 first</h3>
+              <p>Authorize Microsoft 365 with your company account. This is the highest-value connection for workflows because it can bring in Outlook, calendar, OneDrive, SharePoint, and related work context where enabled.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">3</div>
+            <div class="step-content">
+              <h3>Enable file and document support</h3>
+              <p>Confirm PDF and file connectors are available. Use them when comparing vendor quotes, reading account documents, summarizing meeting notes, or extracting key details from uploaded files.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">4</div>
+            <div class="step-content">
+              <h3>Add PowerPoint intentionally</h3>
+              <p>Install or enable Claude for PowerPoint when you want Claude inside a deck. It is best for editing an open deck, preserving layouts, and iterating on selected slides.</p>
+              <p>For a full deck generated from many files, Cowork may be the better starting point.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">5</div>
+            <div class="step-content">
+              <h3>Connect Slack only if your team uses it</h3>
+              <p>If your client team relies on Slack, authorize it so Claude can help find decisions, owners, and context from channels you already have access to.</p>
+            </div>
+          </article>
+          <article class="step-card">
+            <div class="step-number">6</div>
+            <div class="step-content">
+              <h3>Test with a real request</h3>
+              <p>Ask: "What meetings do I have tomorrow, and do any of them include agenda details or linked prep materials?" If Claude cannot access the calendar, return to Connectors and re-authorize Microsoft 365.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <h2 class="lesson-title">What each connection is for</h2>
+        <div class="capability-grid">
+          <div class="cap-item"><strong>Microsoft 365:</strong> Email, calendar, OneDrive, SharePoint, and meeting preparation where enabled.</div>
+          <div class="cap-item"><strong>PDF:</strong> Quotes, contracts, handouts, transcripts, and account packets.</div>
+          <div class="cap-item"><strong>PowerPoint:</strong> Editing open decks, preserving templates, and improving slide structure.</div>
+          <div class="cap-item"><strong>Slack:</strong> Team decisions, project context, and quick history checks where your team uses Slack.</div>
+        </div>
+      </section>
+
+      <section class="lesson-section">
+        <div class="info-box">
+          <strong>Permissions matter.</strong> Connectors should mirror the access you already have. They are not a shortcut around normal company permissions.
+        </div>
+        <div class="warn-box">
+          <strong>Third-party connectors:</strong> If you need something like Gainsight or another sales platform, ask the tool owner or admin to enable it.
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <nav class="page-nav" aria-label="Page navigation">
+    <a class="btn btn-ghost" href="step-2.html">Configure settings</a>
+    <a class="btn btn-primary" href="step-4.html">Set up Projects</a>
+  </nav>
+
+  <footer class="site-footer"></footer>
+  <script src="script.js?v=20260519e"></script>
+</body>
+</html>

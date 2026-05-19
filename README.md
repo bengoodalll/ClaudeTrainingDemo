@@ -14,11 +14,12 @@ Then open `http://localhost:4177/index.html`.
 
 ## GitHub Pages Deploy
 
-This repository includes `.github/workflows/pages.yml`, which deploys the static site to GitHub Pages on pushes to `main` or `master`.
+This is a static site, so no custom GitHub Actions workflow is needed.
 
 1. Upload or push this folder's contents to a GitHub repository.
 2. In GitHub, open `Settings` -> `Pages`.
-3. Set `Source` to `GitHub Actions`.
-4. Push to `main` or `master`, or run the workflow manually from the `Actions` tab.
+3. Under `Build and deployment`, set `Source` to `Deploy from a branch`.
+4. Set `Branch` to `main` and the folder to `/ (root)`, then save.
+5. GitHub Pages will publish `index.html` and the supporting files directly from the repository root.
 
-The workflow publishes only the site files into a clean `_site` artifact: HTML, CSS, JavaScript, `.nojekyll`, and `test-documents/`.
+If GitHub shows an older failing `Deploy to GitHub Pages` workflow, push this updated copy or delete `.github/workflows/pages.yml` in GitHub. The expected successful check is GitHub's built-in `pages build and deployment`.
